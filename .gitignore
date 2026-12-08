@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# Environments
+.venv/
+.env
+
+# Output folders
+data
+
+# OS files
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
+
+# Private research assets and local runs
+/results/*
+!/results/README.md
+/output/
+/figures/
+/cache/
+/tmp/
+*.parquet
+*.sqlite*
+*.db
+*.duckdb
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.log
+*.env
+.env.*
+*.pem
+*.key
+credentials*
+*.pdf
+*.docx
+*.xlsx
+*.ipynb
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.webp
+*.zip
+*.csv
+*.tsv
+*.dat
+*.geojson
+*.shp
+!examples/synthetic/
+!examples/synthetic/*.csv
+!examples/synthetic/*.tsv
+!examples/synthetic/*.dat
+!examples/synthetic/*.geojson
+/config/*.local.json
+/config/local*.json
+
+# V2 private development environment and profiling evidence
+/.venv-v2/
+/results/v2a/
+/results/v2b*/
+/*.duckdb
+*.duckdb.wal
+
+# Private Gold builds and downloaded reference snapshots
+/results/v2c*/
+
+# Private release preparation evidence
+/results/v2d/
+/.pytest_cache/

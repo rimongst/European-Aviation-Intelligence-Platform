@@ -1,0 +1,103 @@
+{
+  "version": "2c.1",
+  "policy": "gold-2c-strict-v1",
+  "inputs": [
+    "published hash-verified Silver",
+    "optional separately hash-verified Eurostat reporting evidence"
+  ],
+  "confidentiality": "private only; no disclosure clearance",
+  "null_policy": "unknown unless metric-specific reason; never coerce to zero",
+  "facts": {
+    "fact_route_measure_year": {
+      "key": [
+        "origin_airport_id",
+        "destination_airport_id",
+        "year",
+        "measure_family",
+        "unit",
+        "market"
+      ],
+      "source": "Silver annual mirror and observation",
+      "grain": "Directed route and selected source"
+    },
+    "fact_airport_year": {
+      "key": [
+        "airport_id",
+        "year",
+        "metric_id",
+        "unit",
+        "market",
+        "provenance",
+        "source_snapshot_id"
+      ],
+      "source": "Silver airport official or Gold contribution",
+      "grain": "Separate official and partial"
+    },
+    "fact_airport_facility_year": {
+      "key": [
+        "airport_id",
+        "year",
+        "infrastructure_type",
+        "unit",
+        "source_snapshot_id"
+      ],
+      "source": "Silver aviation facility",
+      "grain": "Unique count by type"
+    },
+    "fact_region_year": {
+      "key": [
+        "region_code",
+        "year",
+        "dataset_id",
+        "metric_id",
+        "unit",
+        "provenance",
+        "source_snapshot_id"
+      ],
+      "source": "Silver regional source or eligible 2021 Gold airport contribution",
+      "grain": "Vintage preserved; source code has candidate-only match"
+    },
+    "fact_route_status_year": {
+      "key": [
+        "origin_airport_id",
+        "destination_airport_id",
+        "year"
+      ],
+      "source": "Annual route evidence",
+      "grain": "Unknown distinct from closure"
+    },
+    "fact_reporting_coverage": {
+      "key": [
+        "reporting_country",
+        "reporting_airport",
+        "year",
+        "dataset_id",
+        "source_snapshot_id"
+      ],
+      "source": "Silver plus official evidence",
+      "grain": "Independent obligation and completeness"
+    },
+    "fact_reporting_measure_coverage": {
+      "key": [
+        "reporting_country",
+        "reporting_airport",
+        "year",
+        "metric_id",
+        "unit",
+        "source_dataset_id"
+      ],
+      "source": "Silver annual observations",
+      "grain": "Explicit annual slots only"
+    },
+    "fact_data_quality_year": {
+      "key": [
+        "year",
+        "market",
+        "measure_family",
+        "unit"
+      ],
+      "source": "Gold candidate and policy",
+      "grain": "Counts and explicit denominators"
+    }
+  }
+}

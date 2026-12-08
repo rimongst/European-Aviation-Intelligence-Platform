@@ -1,0 +1,13 @@
+FROM python:3.12.6-slim-bookworm
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+WORKDIR /app
+COPY v2/requirements.lock.txt /app/v2/requirements.lock.txt
+RUN python -m pip install --no-cache-dir -r /app/v2/requirements.lock.txt && python -m pip check \
+    && useradd --create-home --uid 10002 silver \
+    && install -d -o silver -g silver /runs
+COPY v2/ /app/v2/
+ARG AIRLINE_BUILD_COMMIT
+ENV AIRLINE_BUILD_COMMIT=${AIRLINE_BUILD_COMMIT}
+USER silver
+ENTRYPOINT ["python","-m","v2.demo"]
+CMD ["--output","/runs/demo"]

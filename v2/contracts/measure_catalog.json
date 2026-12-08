@@ -1,0 +1,92 @@
+{
+  "source": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/TRA_MEAS/latest",
+  "retrieved": "2026-12-07",
+  "source_response_sha256": "4912ef5442e84ae5a7eaa3ecbf4a2c37fb2c583de8ac19e9429ca97924673605",
+  "entries": {
+    "PAS_BRD": {
+      "family": "PAS_BRD",
+      "route_unit": "PAS",
+      "route_concept": "A1 Flight Stage",
+      "reporting_side": "combined",
+      "status": "Verified"
+    },
+    "PAS_BRD_ARR": {
+      "family": "PAS_BRD",
+      "route_unit": "PAS",
+      "route_concept": "A1 Flight Stage",
+      "reporting_side": "arrival",
+      "status": "Verified"
+    },
+    "PAS_BRD_DEP": {
+      "family": "PAS_BRD",
+      "route_unit": "PAS",
+      "route_concept": "A1 Flight Stage",
+      "reporting_side": "departure",
+      "status": "Verified"
+    },
+    "PAS_CRD": {
+      "family": "PAS_CRD",
+      "route_unit": "PAS",
+      "route_concept": "B1 On-Flight Origin/Destination",
+      "reporting_side": "combined",
+      "status": "Verified"
+    },
+    "PAS_CRD_ARR": {
+      "family": "PAS_CRD",
+      "route_unit": "PAS",
+      "route_concept": "B1 On-Flight Origin/Destination",
+      "reporting_side": "arrival",
+      "status": "Verified"
+    },
+    "PAS_CRD_DEP": {
+      "family": "PAS_CRD",
+      "route_unit": "PAS",
+      "route_concept": "B1 On-Flight Origin/Destination",
+      "reporting_side": "departure",
+      "status": "Verified"
+    },
+    "CAF_PAS": {
+      "family": "CAF_PAS",
+      "route_unit": "FLIGHT",
+      "route_concept": "A1 commercial passenger flights",
+      "reporting_side": "combined",
+      "status": "Verified"
+    },
+    "CAF_PAS_ARR": {
+      "family": "CAF_PAS",
+      "route_unit": "FLIGHT",
+      "route_concept": "A1 commercial passenger flights",
+      "reporting_side": "arrival",
+      "status": "Verified"
+    },
+    "CAF_PAS_DEP": {
+      "family": "CAF_PAS",
+      "route_unit": "FLIGHT",
+      "route_concept": "A1 commercial passenger flights",
+      "reporting_side": "departure",
+      "status": "Verified"
+    },
+    "ST_PAS": {
+      "family": "ST_PAS",
+      "route_unit": "SEAT",
+      "route_concept": "A1 available passenger seats",
+      "reporting_side": "combined",
+      "status": "Verified"
+    },
+    "ST_PAS_ARR": {
+      "family": "ST_PAS",
+      "route_unit": "SEAT",
+      "route_concept": "A1 available passenger seats",
+      "reporting_side": "arrival",
+      "status": "Verified"
+    },
+    "ST_PAS_DEP": {
+      "family": "ST_PAS",
+      "route_unit": "SEAT",
+      "route_concept": "A1 available passenger seats",
+      "reporting_side": "departure",
+      "status": "Verified"
+    }
+  },
+  "unknown_route_measure_status": "Unverified"
+}

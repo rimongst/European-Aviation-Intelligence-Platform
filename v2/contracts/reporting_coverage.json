@@ -1,0 +1,25 @@
+{
+  "version": "2.0-B",
+  "grain": ["source_snapshot_id", "dataset_id", "reporting_country", "reporting_airport", "year"],
+  "columns": {
+    "airport_id": "nullable snapshot entity identifier",
+    "reporting_airport": "raw reporting endpoint with country prefix",
+    "reporting_country": "source dataset reporting country",
+    "year": "four-digit reference year",
+    "dataset_id": "Eurostat dissemination dataset",
+    "reporting_category": "official evidence category or Unknown",
+    "reporting_obligation": "Required (A1/B1), Not required, or Unknown obligation",
+    "coverage_status": "independent summary of evidence and observed publication",
+    "period_complete": "nullable boolean, true only on explicit coverage evidence",
+    "published_months": "count of distinct observed numeric monthly periods",
+    "published_quarters": "count of distinct observed numeric quarterly periods",
+    "annual_numeric_cells": "count of explicit annual numeric cells",
+    "numeric_cells": "count of numeric cells across all published frequencies",
+    "evidence_source": "official metadata URL or verified reporting-category source",
+    "source_snapshot_id": "content-addressed source snapshot"
+  },
+  "coverage_states": ["Required and observed", "Required but coverage incomplete", "Not required",
+                      "Unknown obligation", "Incomplete period", "Not available",
+                      "Observed; completeness unresolved"],
+  "publication_caveat": "The number of published cells cannot prove complete exposure or known service absence."
+}

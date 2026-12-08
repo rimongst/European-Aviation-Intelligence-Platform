@@ -1,0 +1,19 @@
+{
+  "status": "Proposed",
+  "contract_version": "2.0-A",
+  "source_cell_grain": ["source_file_id", "row_no", "time_period"],
+  "transport_report_grain": ["snapshot_id", "dataset_id", "reporting_country", "reporting_airport_token", "partner_airport_token", "frequency", "time_period", "measure_code", "unit_code"],
+  "mirror_grain": ["snapshot_family_id", "origin_airport_id", "destination_airport_id", "frequency", "period_id", "measure_family", "unit_code", "coverage_policy_id"],
+  "regional_passenger_grain": ["snapshot_id", "source_region_code", "frequency", "period_id", "measure_code", "unit_code"],
+  "regional_economic_grain": ["snapshot_id", "dataset_id", "source_region_code", "frequency", "period_id", "unit_code"],
+  "facility_grain": ["snapshot_id", "source_airport_code", "frequency", "period_id", "infrastructure_type"],
+  "route_year_grain": ["release_id", "scope_policy_id", "origin_airport_id", "destination_airport_id", "year", "measure_family", "unit_code", "annual_origin"],
+  "airport_year_grain": ["release_id", "scope_policy_id", "airport_id", "year", "measure_family", "unit_code", "annual_origin"],
+  "region_year_grain": ["release_id", "scope_policy_id", "region_id", "year", "metric_code", "unit_code", "annual_origin"],
+  "quality_fact_grain": ["run_id", "rule_id", "scope_id"],
+  "annual_origin": ["published_annual", "monthly_rollup", "quarterly_rollup"],
+  "presence": ["positive", "zero", "unavailable", "blank", "not_reported", "invalid"],
+  "coverage": ["sufficient", "insufficient", "unknown", "end_of_window"],
+  "route_state": ["Active", "First Observed", "Retained", "Discontinued", "Reactivated", "Unknown", "Censored"],
+  "official_unit_pairs": {"PAS_CRD":"PAS", "PAS_BRD":"PAS", "ST_PAS":"SEAT", "CAF_PAS":"FLIGHT"}
+}
