@@ -1,6 +1,6 @@
 # Changelog
 
-## v2.0.0 candidate
+## v2.0.0
 
 - Archived the original master's research implementation and added a separate V1 synthetic re-execution workflow.
 - Profiled the retained aviation sources and defined source grains, measures, market scope and quality rules.

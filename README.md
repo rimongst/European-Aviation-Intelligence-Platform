@@ -1,12 +1,14 @@
 # European Aviation Intelligence Platform (EAIP)
 
+[![V2 synthetic validation](https://github.com/rimongst/European-Aviation-Intelligence-Platform/actions/workflows/v2.yml/badge.svg?branch=main)](https://github.com/rimongst/European-Aviation-Intelligence-Platform/actions/workflows/v2.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 ## Project Overview
 
-**Version candidate v2.0.0 · European Aviation Data Engineering & Analytics Framework**
+**v2.0.0 · European Aviation Data Engineering & Analytics Framework**
 
 EAIP is an independent personal research and engineering project for European air transport analysis. It grew out of Shitan Gao's master's research at EDHEC Business School. The original implementation and research history remain in the separate Airline-Route archive.
 
-The planned GitHub repository is [rimongst/European-Aviation-Intelligence-Platform](https://github.com/rimongst/European-Aviation-Intelligence-Platform). EAIP has no affiliation with or endorsement from IATA, Eurostat or another aviation or statistical organisation.
+The GitHub repository is [rimongst/European-Aviation-Intelligence-Platform](https://github.com/rimongst/European-Aviation-Intelligence-Platform). EAIP has no affiliation with or endorsement from IATA, Eurostat or another aviation or statistical organisation.
 
 ## Aviation Business Problem
 
@@ -74,7 +76,7 @@ The example returns four market-specific route-year rows from two invented direc
 
 ## Validation & Reproducibility
 
-The separate research archive was validated against full local Silver and Gold snapshots. The public reproducibility check uses synthetic inputs on macOS and Linux Docker. It builds both layers and exercises read-only analytical SQL without access to the research archive. The V2 tests in this repository are independently runnable. Historical V1 tests belong to the separate Airline-Route archive. The GitHub Actions workflow is configured for synthetic Linux checks, pending its first hosted run.
+The separate research archive was validated against full local Silver and Gold snapshots. The public reproducibility check uses synthetic inputs on macOS and Linux Docker. It builds both layers and exercises read-only analytical SQL without access to the research archive. The V2 tests in this repository are independently runnable. Historical V1 tests belong to the separate Airline-Route archive. The first GitHub-hosted run passed the synthetic Linux workflow and automated tests.
 
 ## Data Sources & Licensing
 
@@ -86,7 +88,7 @@ Route-level coverage depends on reporting and dissemination. Synthetic records d
 
 ## Roadmap
 
-The current milestone is release review of the frozen framework, reproducible walkthrough and documentation. Future milestones may address historical geography, revised research definitions and further analytical products after author approval.
+v2.0.0 provides the frozen framework, reproducible walkthrough and documentation. Future milestones may address historical geography, revised research definitions and further analytical products after author approval.
 
 ## Author
 
